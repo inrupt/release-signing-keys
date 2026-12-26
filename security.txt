@@ -1,6 +1,6 @@
 Contact: mailto:security@inrupt.com
 Contact: https://www.inrupt.com/security
-Expires: 2027-03-01T00:00:00.000Z
+Expires: 2027-12-01T00:00:00.000Z
 Encryption: https://www.inrupt.com/security/inrupt-security-public.asc
 Acknowledgments: https://www.inrupt.com/security#acknowledgments
 Policy: https://www.inrupt.com/security
