@@ -27,6 +27,23 @@ If Inrupt replaces this key, the new key is published here and on the release si
 
 Retired keys: none.
 
+## security.txt and the security team's PGP key
+
+This repository also holds two files that www.inrupt.com serves through redirects, because the website can't serve plain-text files itself:
+
+| File | Served at | Purpose |
+| --- | --- | --- |
+| [`security.txt`](security.txt) | <https://www.inrupt.com/.well-known/security.txt> and <https://www.inrupt.com/security.txt> | How to report a security issue ([RFC 9116](https://www.rfc-editor.org/rfc/rfc9116)) |
+| [`inrupt-security-public.asc`](inrupt-security-public.asc) | <https://www.inrupt.com/security/inrupt-security-public.asc> | OpenPGP key for encrypting reports to security@inrupt.com |
+
+The PGP key's fingerprint is `A0C4 615E 02AF 85F5 141D 7F77 120A 4899 8DE0 8BDC`. Check it with:
+
+```bash
+gpg --show-keys inrupt-security-public.asc
+```
+
+The `Expires` field in `security.txt` must stay less than a year ahead and must not pass the PGP key's own expiry date. Update both before either runs out.
+
 ## Contact
 
 security@inrupt.com
